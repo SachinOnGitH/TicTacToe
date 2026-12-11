@@ -14,7 +14,7 @@ def display_board(board):
 
 
 def enter_move(board):
-    # asks the user for a square number until a valid one is given
+    # asks the player (us) for a square number until a valid one is given
     while True:
         move = input("Enter your move: ")
 
@@ -49,7 +49,7 @@ def make_list_of_free_fields(board):
 
 
 def victory_for(board, sign):
-    # check the three rows and the three columns
+    # checking the three rows and the three columns
     for i in range(3):
         if board[i][0] == sign and board[i][1] == sign and board[i][2] == sign:
             return True
@@ -87,7 +87,7 @@ def check_game_over(board):
     return False
 
 
-# --- main program ---
+#main program
 board = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 board[1][1] = "X"  # computer always starts in the middle
 display_board(board)
